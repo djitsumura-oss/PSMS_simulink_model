@@ -1,0 +1,18 @@
+# MATLAB automatic backups and autosaves
+*.asv
+*.mat
+~*
+
+# Simulink code generation and simulation cache
+slprj/
+*_ert_rtw/
+*_grt_rtw/
+*_slstub.slx
+
+# MATLAB Project generated files
+resources/
+_mattest/
+
+# OS generated files
+.DS_Store
+Thumbs.db
